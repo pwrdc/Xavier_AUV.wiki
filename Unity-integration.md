@@ -5,7 +5,7 @@ In `definition.py` mode variable is used to set mode of simulation.
 Modes: Rov, Simulation.
 
 ## To use simulation mode:
-1. Download simulation from https://github.com/pwrdc/TransdecEnvironmentSimulation on branch `###/***`
+1. Download simulation from https://github.com/pwrdc/TransdecEnvironmentSimulation on branch `###_***`
    1. `###` - testing
    2. `***` - your operating system
 2. Run `pip install PyTransdec`
