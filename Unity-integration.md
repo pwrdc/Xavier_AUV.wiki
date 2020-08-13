@@ -1,5 +1,3 @@
-# Unity integration in xavier
-
 Installing Unity simulation
 1. Clone `https://github.com/pwrdc/TransdecEnvironment` and switch to branch `xavier_auv_integration` or a branch that has its changes.
 5. Download and run Unity Hub.
