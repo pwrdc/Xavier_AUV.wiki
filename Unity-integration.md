@@ -2,7 +2,7 @@
 1. Clone `https://github.com/pwrdc/TransdecEnvironment` and switch to branch `xavier_auv_integration` or a branch that has its changes.
 5. Download and run Unity Hub.
 5. Click add and navigate to the cloned folder.
-6. Double click on the added project
+6. Double click on the added project.
 7. Select one of the scenes in `Scenes` folder.
 
 ### Installing communication layer
@@ -13,11 +13,11 @@
 ### Running Xavier_AUV tasks in simulation
 1. Clone this repository and switch to branch `unity_integration` or a branch that has its changes.
 2. Make sure that MAINDEF.MODE is set to `SIMULATION_NO_NN` in `definitions.py`
-(after you train all of the needed YOLO models you can switch it to `SIMULATION`)
-3. Run `python3 -m main`
+(after you train all of the needed YOLO models you can switch it to `SIMULATION`).
+3. Run `python3 -m main`.
 4. Click Run in the Unity Editor.
 
-Useful debugging utilities inside of the simulation.
+### Useful debugging utilities inside of the simulation
 
 When you have the game view focused you can use debugging shortcuts.
 - `V` to toggle debug screen on and off
