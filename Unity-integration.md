@@ -1,8 +1,10 @@
-### Installing Unity simulation
+### Installing simulation
 1. Clone `https://github.com/pwrdc/TransdecEnvironment` and switch to branch `xavier_auv_integration` or a branch that has its changes.
-5. Download and run Unity Hub.
-5. Click add and navigate to the cloned folder.
-6. Double click on the added project.
+2. Download and run Unity Hub.
+3. Log in to use paid assets (*README.md* in TransdecEnvironment includes instructions for working without them).
+4. Click add and navigate to the cloned folder.
+5. Double click on the added project.
+6. Go to Windows->Assets Store and search for *Aura 2*, click import.
 7. Select one of the scenes in `Scenes` folder.
 
 ### Installing communication layer
